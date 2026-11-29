@@ -17,7 +17,7 @@
 
 <!-- Animated Typing -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=[YOUR_ROLE];[YOUR_TECH_INTEREST];Passionate+Developer;Always+Learning+Something+New!" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=[AI Engineer];[Solving Real World Problems and Creating Crazy Code];Passionate+Developer;Always+Learning+Something+New!" alt="Typing SVG">
 </p>
 
 <!-- Social Badges -->
